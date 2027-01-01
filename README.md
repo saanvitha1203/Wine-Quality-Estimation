@@ -59,6 +59,7 @@ I also learned how to evaluate different models, understand feature importance a
 - `Wine_Quality_Estimation_Project.ipynb` – Complete notebook with code and outputs.
 - `Wine_Quality_Estimation_Project.py` – Python script.
 - `winequality-red.csv` – Dataset used for the project.
+- `winequality-white.csv` – Dataset used for the project.
 
 ## Conclusion
 This project helped me understand how data analysis and Machine Learning can be applied to a real-world dataset.
