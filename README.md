@@ -5,12 +5,20 @@ The project uses a red wine dataset containing different physicochemical propert
 This project was also an opportunity for me to understand how Machine Learning works through practical implementation.
 
 ## Dataset
-The project uses the Red Wine Quality dataset.
+The project uses the Red Wine Quality dataset and White Wine dataset.
+Red wine dataset:
 - Original records: 1,599
 - Features: 11 physicochemical properties
 - Target variable: Quality
 - Duplicate records were removed during data cleaning.
 - Records after removing duplicates: 1,359
+White wine dataset:
+- Original records: 4898
+- Features: 11 physicochemical properties
+- Target variable: Quality
+- Duplicate records were removed during data cleaning.
+- Records after removing duplicates: 3961
+
 
 ## Technologies Used
 - Python
